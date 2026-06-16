@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Dataset
+Dataset/
+PlantImages_Train/
+PlantImages_Test/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# PyCharm
+.idea/
+
+*.jpg
+*.JPG
+*.jpeg
+*.png
