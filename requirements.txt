@@ -3,6 +3,6 @@ uvicorn
 python-multipart
 opencv-python-headless
 numpy
-keras
+python-dotenv
 tensorflow
 google-genai

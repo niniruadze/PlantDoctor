@@ -3,7 +3,7 @@ import cv2
 from google import genai
 from fastapi import FastAPI, File, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from keras.models import load_model
+from tensorflow.keras.models import load_model
 from dotenv import load_dotenv
 load_dotenv()
 
